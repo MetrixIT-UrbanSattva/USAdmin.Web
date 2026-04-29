@@ -1,0 +1,14 @@
+{
+  "686533":{"state":"Kerala","stateCode":"KL","dists":[{"city":"Kottayam","cityCode":"KLKTT","mandals":[{"label":"Kottayam","value":"Kottayam","areas":[{"label":"Channanikadu","value":"Channanikadu"},{"label":"Kuzhimattom","value":"Kuzhimattom"}]}]}]},
+
+  "722136":{"state":"West Bengal","stateCode":"WB","dists":[{"city":"Bankura","cityCode":"WBBNK","mandals":[{"label":"Indpur","value":"Indpur","areas":[{"label":"Indpur","value":"Indpur"},{"label":"Keliapathar","value":"Keliapathar"}]}]}]},
+
+  "759122":{"state":"Odisha","stateCode":"OR","dists":[{"city":"Angul","cityCode":"ORANU","mandals":[{"label":"Angul","value":"Angul","areas":[{"label":"Angul","value":"Angul"}]}]}]},
+
+  "791102":{"state":"Arunachal Pradesh","stateCode":"AR","dists":[{"city":"East Siang","cityCode":"ARESN","mandals":[{"label":"Kebang","value":"Kebang","areas":[{"label":"Babuk","value":"Babuk"},{"label":"Kallek","value":"Kallek"},{"label":"Kebang","value":"Kebang"},{"label":"Kebang-Denki","value":"Kebang-Denki"},{"label":"Pangi","value":"Pangi"},{"label":"Poklek","value":"Poklek"},{"label":"Radha","value":"Radha"},{"label":"Rottung","value":"Rottung"},{"label":"Sissen","value":"Sissen"},{"label":"Sole","value":"Sole"},{"label":"Yemsing","value":"Yemsing"}]}]}]},
+
+  "795002":{"state":"Manipur","stateCode":"MN","dists":[{"city":"Imphal West","cityCode":"MNIWT","mandals":[{"label":"Lamsang","value":"Lamsang","areas":[{"label":"Loitang Khullen","value":"Loitang Khullen"}]}]}]},
+  "795008":{"state":"Manipur","stateCode":"MN","dists":[{"city":"Imphal East","cityCode":"MNIES","mandals":[{"label":"Keirao Bitra","value":"Keirao Bitra","areas":[{"label":"Lemba Khul","value":"Lemba Khul"}]}]}]},
+
+  "855117":{"state":"Bihar","stateCode":"BR","dists":[{"city":"Kishanganj","cityCode":"BRKNG","mandals":[{"label":"Pothia","value":"Pothia","areas":[{"label":"Barapokhar","value":"Barapokhar"},{"label":"Chitma","value":"Chitma"}]}]}]}
+}

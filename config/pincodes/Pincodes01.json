@@ -1,0 +1,9 @@
+{
+  "110003":{"state":"Delhi","stateCode":"DL","dists":[{"city":"South East Delhi","cityCode":"DLSED","mandals":[{"label":"Defence Colony","value":"Defence Colony","areas":[{"label":"Aliganj","value":"Aliganj"}]}]}]},
+
+  "134003":{"state":"Haryana","stateCode":"HR","dists":[{"city":"Ambala","cityCode":"HRAMB","mandals":[{"label":"Ambala","value":"Ambala","areas":[{"label":"Ambala","value":"Ambala"}]}]}]},
+
+  "143102":{"state":"Punjab","stateCode":"PB","dists":[{"city":"Amritsar","cityCode":"PBAMS","mandals":[{"label":"Ajnala","value":"Ajnala","areas":[{"label":"Alampur","value":"Alampur"}]}]}]},
+
+  "380058":{"state":"Gujarat","stateCode":"GJ","dists":[{"city":"Ahmadabad","cityCode":"GJAHM","mandals":[{"label":"Daskroi","value":"Daskroi","areas":[{"label":"Ambli","value":"Ambli"},{"label":"Ghuma","value":"Ghuma"},{"label":"Shela","value":"Shela"}]}]}]}
+}

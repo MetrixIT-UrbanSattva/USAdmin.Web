@@ -1,0 +1,132 @@
+{
+    "kmvaPostUserLoginAPI": "http://localhost:3201/kmvad/admn/user/login",
+    "postPincodesDataAPI": "http://localhost:3201/kmv/pincodes/data/",
+    "kmvaPostUserForgotPasswordAPI": "http://localhost:3201/kmvad/admn/user/forgot/password",
+    "kmvaPostUserOtpVerificationAPI": "http://localhost:3201/kmvad/admn/user/forgot/password/otp/verify",
+    "kmvaPostUserResetPasswordAPI": "http://localhost:3201/kmvad/admn/user/reset/password",
+
+    "postAdminUserCreateApi": "http://localhost:3202/kmva/admin/users/create",
+    "getAdminUsersListApi": "http://localhost:3202/kmva/admin/users/list",
+    "postAdminUserViewApi": "http://localhost:3202/kmva/admin/users/view/",
+    "kmvaPutAdminUserDetailsUpdateApi": "http://localhost:3202/kmva/admin/users/update/",
+
+    "postVendorOrganisationListAPI": "http://localhost:3203/kmvad/vendors/organisation/list",
+    "postVendorOrganisationCreateAPI": "http://localhost:3203/kmvad/vendors/organisation/create",
+    "postVendorOrganisationViewAPI": "http://localhost:3203/kmvad/vendors/organisation/view",
+    "putVendorOrganisationEditAPI": "http://localhost:3203/kmvad/vendors/organisation/edit",
+    "putVendorOrganisationStatusAPI": "http://localhost:3203/kmvad/vendors/organisation/status/update",
+    "putVendorOrganisationDeleteAPI": "http://localhost:3203/kmvad/vendors/organisation/delete",
+
+    "kmvaPostVndrsBranchCreateAPI": "http://localhost:3204/kmvad/vobranches/create/branch",
+    "kmvaPostVndrsBranchesListAPI":"http://localhost:3204/kmvad/vobranches/get/branches/list",
+    "kmvaPostVndrsBranchesViewAPI":"http://localhost:3204/kmvad/vobranches/get/branches/view",
+    "kmvaPutVndrsBranchUpdateAPI":"http://localhost:3204/kmvad/vobranches/get/branches/edit",
+
+    "postVndrOrgItemCreateAPI": "http://localhost:3206/kmva/voitem/create",
+    "postVndrOrdItemUnitListAPI": "http://localhost:3206/kmva/voitem/units/list",
+    "postVndrOrgItemListAPI": "http://localhost:3206/kmva/voitems/list",
+    "postVndrOrgItemViewAPI": "http://localhost:3206/kmva/voitem/view/",
+    "putVndrOrgItemUpdateAPI": "http://localhost:3206/kmva/voitem/update",
+    "putVndrOrgItemUnitUpdateAPI": "http://localhost:3206/kmva/voitem/unit/update",
+    "putVndrOrgItemUnitDeletAPI": "http://localhost:3206/kmva/voitem/unit/delete/",
+    "putVndrOrgItemStatusUpdate": "http://localhost:3206/kmva/voitem/status/update",
+    "putVndrOrgItemUnitStatusUpdate": "http://localhost:3206/kmva/voitem/unit/status/update",
+    
+    "kmvaPostMonthBasketsListAPI": "http://localhost:3208/kmva/month/baskets/list",
+    "kmvaPostMonthBasketCreateAPI": "http://localhost:3208/kmva/month/basket/create",
+    "kmvaPostMonthBasketDeleteAPI": "http://localhost:3208/kmva/month/basket/delete",
+    "kmvaPostMonthBasketUpdateAPI": "http://localhost:3208/kmva/month/basket/update",
+    "kmvaPostMonthBasketViewAPI": "http://localhost:3208/kmva/month/basket/view",
+    "kmvaPostMonthBasketDefaultAPI": "http://localhost:3208/kmva/month/basket/setdefault",
+
+    "kmvaPostCustomersListAPI": "http://localhost:3209/kmva/vcusrs/list",
+    "kmvaPostCustomersCreateAPI": "http://localhost:3209/kmva/vcusrs/create",
+    "kmvaPostCustomersViewAPI": "http://localhost:3209/kmva/vcusrs/view",
+    "kmvaPostCustomersEditAPI": "http://localhost:3209/kmva/vcusrs/profile",
+    "kmvaPutCustomerStatusUpdateAPI": "http://localhost:3209/kmva/vcusrs/status/update",
+
+    "kmvaPostCustomerCartListAPI": "http://localhost:3211/kmva/vocu/cart/items",
+    "kmvaPostCustomerCartItemViewAPI": "http://localhost:3211/kmva/vocu/cart/item/view",
+    "kmvaPostCustomerCartItemUpdateQtyAPI": "http://localhost:3211/kmva/vocu/cart/item/update",
+    "kmvaPostCustomerCartItemDeleteAPI": "http://localhost:3211/kmva/vocu/cart/item/delete",
+
+    "postDeliveryPatnersList" : "http://localhost:3275/kmva/delivery/partners/list",
+    "postDeliveryPatnersCreate" : "http://localhost:3275/kmva/delivery/partners/Create",
+    "putDeliveryPatnersStatusUpdate" : "http://localhost:3275/kmva/delivery/partners/status",
+    "putDeliveryPatnersDelete" : "http://localhost:3275/kmva/delivery/partners/delete/",
+    
+    "kmvaGetVoItemDetailsAPI": "http://localhost:3207/kmva/voitem/details/list",
+    "kmvaPostVoItemDetailsCreateAPI": "http://localhost:3207/kmva/voitem/details/create",
+    "kmvaPostVoItemDetailsEditAPI": "http://localhost:3207/kmva/voitem/details/edit",
+    
+    "postWarehouseListAPI": "http://localhost:3205/kmvad/vo/warehouses/list",
+    "createWarehouseAPI": "http://localhost:3205/kmvad/vo/warehouse/create",
+    "viewWarehouseAPI": "http://localhost:3205/kmvad/vo/warehouse/view",
+    "putWarehouseEditAPI": "http://localhost:3205/kmvad/vo/warehouse/edit",
+    "PutWarehouseDeleteAPI": "http://localhost:3205/kmvad/vo/warehouse/delete",
+    "PostWarehouseStaUpdAPI": "http://localhost:3205/kmvad/vo/warehouse/status/update",
+
+    "kmvaPostVndrItemsStockBillCreateAPI": "http://localhost:3212/kmva/vnd/items/stock/bill/create",
+    "kmvaPostVndrItemsStockListAPI": "http://localhost:3212/kmva/vnd/items/stock/list",
+    "kmvaPostVndrItemsStockMoveCreateAPI": "http://localhost:3212/kmva/vnd/items/stock/moves/create",
+    "kmvaPostVndrItemsStockViewAPI": "http://localhost:3212/kmva/vnd/items/stock/view",
+
+    "kmvaPostVndrPoInvoiceCreateAPI" : "http://localhost:3216/kmva/vnd/purchase/order/create",
+    "kmvaPostVndrPoInvoiceListAPI": "http://localhost:3216/kmva/vnd/purchase/order/list",
+    "kmvaPostVndrPoInvoiceLinesListAPI": "http://localhost:3216/kmva/vnd/purchase/order/lines/list",
+    "kmvaPostVndrPoInvoiceViewAPI": "http://localhost:3216/kmva/vnd/purchase/order/View/",
+
+
+    "kmvaGetVndrSalesOrdersListAPI": "http://localhost:3213/kmva/vndr/salesorders/list",
+    "kmvaGetVndrSalesOrdersViewAPI": "http://localhost:3213/kmva/vndr/salesorders/view/",
+    "kmvaGetVndrSalesOrdersItemsViewAPI": "http://localhost:3213/kmva/vndr/salesordersitems/view/",
+    "kmvaPutVndrSalesOrdersConfirmUpdateAPI": "http://localhost:3213/kmva/vndr/salesorders/confirm/update",
+    "kmvaPutVndrSalesOrderStatusUpdateAPI" : "http://localhost:3213/kmva/vndr/salesorders/status/update",
+    "kmvaPutVndrSalesOrderEditAPI": "http://localhost:3213/kmva/vndr/salesorders/edit",
+
+    "kmvaPostVoDeliveryLoCreateAPI": "http://localhost:3214/kmvad/vodeliverylo/create",
+    "kmvaPostVoDeliveryLoListAPI": "http://localhost:3214/kmvad/vodeliverylo/list",
+    "kmvaPostVoDeliveryLoViewAPI": "http://localhost:3214/kmvad/vodeliverylo/view",
+    "kmvaPutVoDeliveryLoDeleteAPI": "http://localhost:3214/kmvad/vodeliverylo/delete",
+    "kmvaPutVoDeliveryLoStatusAPI": "http://localhost:3214/kmvad/vodeliverylo/status",
+     "kmvaPutVoDeliveryLoEditAPI": "http://localhost:3214/kmvad/vodeliverylo/edit",
+
+    "postItemReviewRatingCreate": "http://localhost:3215/kmva/item/review/ratings/create",
+    "postItemReviewRatingList": "http://localhost:3215/kmva/item/review/ratings/list",
+    "postItemReviewRatingView": "http://localhost:3215/kmva/item/review/ratings/view",
+    "putItemReviewRatingEdit": "http://localhost:3215/kmva/item/review/ratings/update",
+    "putItemReviewRatingStatusUpdate": "http://localhost:3215/kmva/item/review/ratings/statusupdate",
+    "putItemReviewRatingDelete": "http://localhost:3215/kmva/item/review/ratings/delete/",
+    
+    "kmvaPostOfferListAPI": "http://localhost:3217/kmva/vooffers/list",
+    "kmvaPostOfferCreateAPI": "http://localhost:3217/kmva/vooffers/create",
+    "kmvaPostOfferViewAPI": "http://localhost:3217/kmva/vooffers/view",
+    "kmvaPutOfferEditAPI": "http://localhost:3217/kmva/vooffers/edit",
+    "kmvaPutOfferrStatusUpdateAPI": "http://localhost:3217/kmva/vooffers/status/update",
+    "kmvaPutOfferDeleteAPI": "http://localhost:3217/kmva/vooffers/delete",
+
+    "kmvaPostCustsSupportListAPI": "http://localhost:3219/kmva/VocSupport/list",
+    "kmvaPostCustsSupportCreateAPI": "http://localhost:3219/kmva/VocSupport/create",
+    "kmvaPutCustsSupportStatusUpdateAPI": "http://localhost:3219/kmva/VocSupport/status/Update",
+
+    "postCustAddressCreateAPI": "http://localhost:3210/kmva/vocu/address/create",
+    "kmvaGetVocAddressListAPI" : "http://localhost:3210/kmva/vocu/addresses/list/",
+    "kmvaPutVocAddressDeleteAPI":"http://localhost:3210/kmva/vocu/address/delete/",
+    "kmvaPutVocAddressDefaultAPI":"http://localhost:3210/kmva/vocu/address/setdefault/",
+    "kmvaPutVocAddressUpdateAPI" : "http://localhost:3210/kmva/vocu/address/update",
+    "kmvaPostVocAddressViewAPI" : "http://localhost:3210/kmva/vocu/address/view/",
+    
+    "kmvaPostVoItemDeliveryLocationListAPI" : "http://localhost:3218/kmva/vo/item/delevary/locations/list",
+    "kmvaPostVoItemDelLocStaUpdAPI": "http://localhost:3218/kmva/vo/item/delevary/locations/status/update",
+    "kmvaputVocAddressDeleteAPI":"http://localhost:3218/kmva/vo/item/del/location/delete",
+    "kmvaPostVoItemDelLocationsCreateAPI": "http://localhost:3218/kmva/vo/item/del/location/create",
+
+    "kmvaPostCustWishlistAPI": "http://localhost:3220/kmva/custs/wishlist",
+    "kmvaPostCustWishlistRemoveAPI": "http://localhost:3220/kmva/custs/wishlist/remove",
+
+    "kmvaPostCustRRReportsListAPI": "http://localhost:3221/kmva/custs/rr/reports/list",
+    "kmvaPostCustRRReportsViewAPI": "http://localhost:3221/kmva/custs/rr/reports/view/",
+    "kmvaPostCustRRReportsDeleteAPI": "http://localhost:3221/kmva/custs/rr/reports/delete/",
+    "kmvaPostCustRRReportsStatusUpdateAPI": "http://localhost:3221/kmva/custs/rr/reports/status/update",
+    "kmvaPostCustRRReportsEditAPI": "http://localhost:3221/kmva/custs/rr/reports/update"
+}

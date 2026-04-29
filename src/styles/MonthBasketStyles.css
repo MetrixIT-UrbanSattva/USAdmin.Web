@@ -1,0 +1,36 @@
+.card-footer {
+    padding: 1rem;
+    border-top: 1px solid rgba(0, 0, 0, .05);
+    /* background-color: #fff */
+  }
+  .card-footer:last-child {
+    border-radius: 0 0 calc(.375rem - 1px) calc(.375rem - 1px)
+  }
+  ul.pagination {
+    font-size: 0.825rem;
+    color: #6C757D;
+    background-color: #fff;
+    border-width: 1px;
+    border-color: #DEE6ED;
+    border-radius: 0.2rem;
+    display: flex;
+    list-style: none;
+  }
+  ul.pagination li a {
+    background-color: #fff;
+    border: 1px solid #DEE6ED;
+    color: #6C757D;
+    display: block;
+    font-size: 0.825rem;
+    padding: 0.3rem 0.75rem;
+    position: relative;
+  }
+  ul.pagination li.disabled a {
+    background-color: #fff !important;
+  }
+  ul.pagination li.active a {
+    background-color: blue;
+  }
+  ul.pagination li.active a {
+    color: black;
+  }

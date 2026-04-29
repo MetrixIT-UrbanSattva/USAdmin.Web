@@ -1,0 +1,81 @@
+{
+    "Oils": [
+      {  "label": "White Sesame oil", "value": "White Sesame oil" },
+      {  "label": "Black Sesame oil", "value": "Black Sesame oil" },
+      {  "label": "Coconut oil", "value": "Coconut oil" },
+      {  "label": "Safflower oil", "value": "Safflower oil" },
+      {  "label": "Sun Flower oil", "value": "Sun Flower oil" },
+      {  "label": "Mustard oil", "value": "Mustard oil" },
+      {  "label": "Castor oil", "value": "Castor oil" },
+      {  "label": "Almond oil", "value": "Almond oil" },
+      {  "label": "Neem oil", "value": "Neem oil" },
+      {  "label": "Eucalyptus oil", "value": "Eucalyptus oil" },
+      {  "label": "Flax seed", "value": "Flax seed" },
+      {  "label": "Kalonji Oil", "value": "Kalonji Oil" }
+    ],
+    "Pulses": [
+      {  "label": "Urad dal", "value": "Urad dal" },
+      {  "label": "Moong dal round", "value": "Moong dal round" },
+      {  "label": "Moong dal split", "value": "Moong dal split" },
+      {  "label": "Toor dal", "value": "Toor dal" },
+      {  "label": "Urad dal black", "value": "Urad dal black (pottu)" },
+      {  "label": "Urad Chilka", "value": "Urad Chilka" },
+      {  "label": "Moong dal green", "value": "Moong dal green" },
+      {  "label": "Chana Dal", "value": "Chana Dal" },
+      {  "label": "Putana", "value": "Putana (putnal pappu)" },
+      {  "label": "Kabuli Chana", "value": "Kabuli Chana (big)" },
+      {  "label": "Kala Chana", "value": "Kala Chana (brown)" },
+      {  "label": "Batana Green", "value": "Batana Green" },
+      {  "label": "Batana White", "value": "Batana White" },
+      {  "label": "Rajma", "value": "Rajma" },
+      {  "label": "Lobia", "value": "Lobia (kidney bean white)" },
+      {  "label": "Masoor Dal", "value": "Masoor Dal" }
+    ],
+    "Spices": [
+      {  "label": "Chilli Powder", "value": "Chilli Powder" },
+      {  "label": "Turmeric Powder", "value": "Turmeric Powder" },
+      {  "label": "Coriander Powder", "value": "Coriander Powder (daniya)" }
+    ],
+    "Cereals": [
+      {  "label": "Wheat", "value": "Wheat" },
+      {  "label": "Maize", "value": "Maize" },
+      {  "label": "Rice", "value": "Rice" },
+      {  "label": "Barley", "value": "Barley" },
+      {  "label": "Oats", "value": "Oats" },
+      {  "label": "Rye", "value": "Rye" },
+      {  "label": "Sorghum", "value": "Sorghum" }
+    ],
+    "Flours": [
+      {  "label": "Rice Flour", "value": "Rice Flour" },
+      {  "label": "Besan", "value": "Besan" },
+      {  "label": "Corn Flour", "value": "Corn Flour" },
+      {  "label": "Maida Flour", "value": "Maida Flour" },
+      {  "label": "Wheat Flour", "value": "Wheat Flour" },
+      {  "label": "Ragi Flour", "value": "Ragi Flour" }
+    ],
+    "Millets": [
+      {  "label": "Brown Top", "value": "Brown Top" },
+      {  "label": "Barnyard", "value": "Barnyard" },
+      {  "label": "Little", "value": "Maida Flour" },
+      {  "label": "Foxtail", "value": "Foxtail" },
+      {  "label": "Kodo", "value": "Kodo" },
+      {  "label": "Finger", "value": "Finger" },
+      {  "label": "Pearl", "value": "Pearl" }
+    ],
+    "Dry fruits": [
+      {  "label": "Kaju", "value": "Kaju" },
+      {  "label": "Almond", "value": "Almond" }
+    ],
+    "Rice": [
+      {  "label": "Sona Masuri", "value": "Sona Masuri" },
+      {  "label": "Chitti Muthyalu", "value": "Chitti Muthyalu" },
+      {  "label": "Basmathi Rice", "value": "Basmathi Rice" },
+      {  "label": "Single Polished", "value": "Single Polished" },
+      {  "label": "Brown Rice", "value": "Brown Rice" }
+    ],
+    "Other": [
+      {  "label": "Honey", "value": "Honey" },
+      {  "label": "Wild Honey", "value": "Wild Honey" },
+      {  "label": "Ghee", "value": "Ghee" }
+    ]
+  }

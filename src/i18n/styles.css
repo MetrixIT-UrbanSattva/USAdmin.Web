@@ -1,0 +1,78 @@
+/**
+ * Copyright (C) Skill Works IT Team - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Skill Works IT Team <contact@skillworksit.com>, Jan 2023
+ */
+
+.app {
+  text-align: center;
+}
+
+.app-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.lang-switch {
+  z-index: 1;
+}
+
+.lang-switch a {
+  margin-left: 20px;
+  color: #61dafb;
+}
+
+
+.sidebar a.sidebar-link {
+  color: rgba(233, 236, 239, 0.5);
+  /* cursor: pointer;
+  display: block;
+  font-weight: 400;
+  padding: 0.625rem 1.625rem; */
+  position: relative;
+  /* text-decoration: none; */
+  transition: color 75ms ease-in-out;
+}
+.sidebar ul.sidebar-nav li.sidebar-item.dropdown a.sidebar-link:before {
+  border: solid;
+  border-width: 0 0.1rem 0.1rem 0;
+  content: ' ';
+  display: inline-block;
+  padding: 2px;
+  position: absolute;
+  right: 1.7rem;
+  top: 1rem;
+  transform: rotate(45deg);
+  transition: all 0.2s ease-out;
+}
+
+.sidebar ul.sidebar-nav li.sidebar-item.dropdown a.sidebar-link.collapsed:before {
+  border: solid;
+  border-width: 0 0.1rem 0.1rem 0;
+  content: ' ';
+  display: inline-block;
+  padding: 2px;
+  position: absolute;
+  right: 1.7rem;
+  top: 1rem;
+  transform: rotate(-135deg);
+  transition: all 0.2s ease-out;
+}
+.sidebar-dropdown .sidebar-item.active .sidebar-link {
+  color: #568fed;
+  font-weight: 400;
+}
+.sidebar ul.sidebar-dropdown.list-unstyled li.sidebar-item a.sidebar-link::before {
+  border: none;
+}
+.dropdown-menu-end {
+  left: auto;
+  right: 0px;
+}
